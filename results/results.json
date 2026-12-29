@@ -1,0 +1,57 @@
+{
+  "kepler_training_cases": 5821,
+  "models": {
+    "light curve network": {
+      "kepler_held_out": {
+        "auc": 0.97,
+        "average_precision": 0.942,
+        "planet_share": 0.355,
+        "cases": 1423
+      },
+      "tess": {
+        "auc": 0.807,
+        "average_precision": 0.852,
+        "planet_share": 0.61,
+        "cases": 1982
+      }
+    },
+    "trees on catalogue numbers": {
+      "kepler_held_out": {
+        "auc": 0.946,
+        "average_precision": 0.876,
+        "planet_share": 0.355,
+        "cases": 1423
+      },
+      "tess": {
+        "auc": 0.798,
+        "average_precision": 0.845,
+        "planet_share": 0.61,
+        "cases": 1982
+      }
+    }
+  },
+  "tess_auc_by_number_of_tess_examples": {
+    "start from Kepler": {
+      "0": 0.807,
+      "50": 0.811,
+      "100": 0.814,
+      "200": 0.829,
+      "400": 0.844,
+      "800": 0.854
+    },
+    "start from nothing": {
+      "50": 0.714,
+      "100": 0.759,
+      "200": 0.818,
+      "400": 0.827,
+      "800": 0.84
+    },
+    "trees on catalogue numbers": {
+      "50": 0.762,
+      "100": 0.82,
+      "200": 0.843,
+      "400": 0.855,
+      "800": 0.876
+    }
+  }
+}
