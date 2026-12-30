@@ -15,7 +15,7 @@ AUC is the chance that a real planet gets a higher score than a false alarm (0.5
 | Light curve network | **0.970** | **0.807** |
 | Boosted trees on catalogue numbers | 0.946 | 0.798 |
 
-How many TESS examples close the gap? AUC on TESS stars that were not used in training:
+How much do TESS examples help? AUC on TESS stars that were not used in training:
 
 | TESS examples | Network, starting from Kepler | Network, starting from nothing | Boosted trees, TESS only |
 |---|---|---|---|
@@ -30,8 +30,9 @@ What this shows:
 
 - A score of 0.97 on Kepler does not carry over. The same network drops to 0.81 on TESS.
 - With 50 TESS examples or fewer, starting from Kepler is clearly the best choice. It is worth about 0.10 in AUC against a network that starts from nothing.
+- More TESS data recovers only part of the loss. Even with 800 examples the best score is 0.876, far from 0.97.
 - From 100 examples on, simple boosted trees trained only on TESS are ahead of the network. The Kepler start still helps the network at every size, but it is no longer the best tool.
-- The right side of the figure shows what separates the two groups. Planets give a flat-bottomed dip, false alarms a more V-shaped one, and in false alarms the odd and even dips differ more.
+- The right side of the figure shows what separates the two groups. Planets give a flat-bottomed dip, false alarms a more V-shaped one. The dotted lines (difference between odd and even dips) are higher for false alarms across the whole window, not only in the dip, so most of that difference is noise in the light curves and not a sign of two stars.
 
 ## TESS cases that are still open
 
