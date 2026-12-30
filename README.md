@@ -1,5 +1,7 @@
 # transit-transfer
 
+![Folded TESS light curve of the planet WASP-121 b](pictures/cover.webp)
+
 Does a planet detector trained on one space telescope still work on another?
 
 When a planet passes in front of its star, the star dims a little. Many other things cause a similar dip, mostly pairs of stars that eclipse each other. NASA's Kepler telescope left thousands of settled cases to learn from. TESS, its successor, watches brighter stars for a much shorter time. This project trains on Kepler, tests on TESS, and measures how many TESS examples it takes before the Kepler knowledge stops being useful.
